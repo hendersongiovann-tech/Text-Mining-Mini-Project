@@ -1,0 +1,30 @@
+{
+    "title": "The Adventure of Sherlock Holmes",
+    "author": "Author Conan Doyle",
+    "section": "a Scandal in bohemia, Part 1 ",
+    "source_url": "https://www.gutenberg.org/ebooks/1661",
+    "total_words": 3468,
+    "unique_words": 1128,
+    "top_words": [
+        {
+            "word": "i",
+            "count": 92
+        },
+        {
+            "word": "you",
+            "count": 63
+        },
+        {
+            "word": "his",
+            "count": 61
+        },
+        {
+            "word": "he",
+            "count": 48
+        },
+        {
+            "word": "my",
+            "count": 33
+        }
+    ]
+}
